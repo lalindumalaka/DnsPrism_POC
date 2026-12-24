@@ -29,31 +29,6 @@ The contribution is an **evaluation protocol and reusable harness**, not a new m
 | Pipeline | `run_poc.py` | Runs everything and writes `results/poc_results.json` |
 | Tests | `tests/test_poc.py` | Split-leakage audit, metric sanity checks, explainer shape checks |
 
-## Quick start
-
-```bash
-git clone https://github.com/lalindumalaka/DnsPrism_POC.git
-cd DnsPrism_POC
-python -m venv .venv
-# Windows: .venv\Scripts\activate     Linux/macOS: source .venv/bin/activate
-pip install -r requirements.txt
-
-pytest -q                       # 5 tests
-python run_poc.py --synthetic   # smoke test only, NOT a result
-```
-
-### Running on a real dataset
-
-```bash
-python run_poc.py --csv path/to/file.csv \
-    --label-col <label column> --session-col <session/flow id column> \
-    [--category-col <light/heavy column>] --n-explain 200
-```
-
-- Non-numeric columns are dropped; any value in the label column other than `benign`, `0` or `Benign` is treated as an attack.
-- Do not commit dataset files. The `.gitignore` excludes `*.csv` and `data/`.
-- The column mapping has **not** been verified against the real dataset files yet.
-
 ## Measurement protocol
 
 Timestamps for each query:

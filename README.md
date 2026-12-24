@@ -5,9 +5,6 @@ Real-time, explainable detection of DNS-based data exfiltration with a lightweig
 > **Status: early proof of concept (work in progress).**
 > The pipeline runs end to end and its tests pass on a synthetic stand-in dataset. It has **not yet been evaluated on CIC-Bell-DNS-EXF-2021**, so this repository reports **no detection or latency results yet**. Numbers will be added only when they come from real, reproducible runs.
 
-Final Year Project (6SENG010C), Informatics Institute of Technology / University of Westminster.
-Author: Lalindu Malaka Palliyaguruge. Supervisor: Pasindu Madhuranga Hewawasam.
-
 ---
 
 ## What this project asks

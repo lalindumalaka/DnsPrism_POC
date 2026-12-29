@@ -56,4 +56,4 @@ def audit_split(parts):
     return {k: dict(rows=len(v), sessions=len(sets[k]), attack_rate=round(float(v["label"].mean()), 3)) for k, v in parts.items()}
 
 def feature_cols(df):
-    return [c for c in df.columns if c not in ("label", "session", "category")]
+    return [c for c in df.columns if c not in ("label", "session", "category", "subclass")]
